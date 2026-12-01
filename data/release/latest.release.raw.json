@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 119,
       "digest": "sha256:1831525d48f62558fdc79bb3023efac3c8dbe1b77f38ebef1c4135e9dedbbdb1",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-04-10T17:10:19Z",
       "updated_at": "2026-04-10T17:10:19Z",
       "browser_download_url": "https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui-0.13.0-darwin-x86_64.tar.gz.sig"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 119,
       "digest": "sha256:6c07910b0b537a75a8db84c751be84f9b13422d63c000e05e90188c757297526",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-04-10T17:10:19Z",
       "updated_at": "2026-04-10T17:10:19Z",
       "browser_download_url": "https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui-0.13.0-freebsd-arm64.tar.gz.sig"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 119,
       "digest": "sha256:ac7102ffc5b0e1feac94e3a139073aeb72ac2275dca90daf8f2ed9a858051b7a",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-04-10T17:10:20Z",
       "updated_at": "2026-04-10T17:10:20Z",
       "browser_download_url": "https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui-0.13.0-linux-arm64.deb.sig"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 119,
       "digest": "sha256:0a4c50b11ec971716155155d7b1429a23df53792f87c1f4a47bb1784a1375a52",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-04-10T17:10:19Z",
       "updated_at": "2026-04-10T17:10:20Z",
       "browser_download_url": "https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui-0.13.0-linux-arm64.rpm.sig"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 2604550,
       "digest": "sha256:ff3a8b0d7cf205362d4a971dc8406bc712cde3952d4392ad3376979f9c062ebe",
-      "download_count": 239,
+      "download_count": 240,
       "created_at": "2026-04-10T17:10:18Z",
       "updated_at": "2026-04-10T17:10:19Z",
       "browser_download_url": "https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui-0.13.0-linux-x86_64.deb"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 2617325,
       "digest": "sha256:e5a0146f31d5f0886e9a6c1cdd6ef546a48837a396ac5a05306ec800295ed379",
-      "download_count": 722,
+      "download_count": 724,
       "created_at": "2026-04-10T17:10:18Z",
       "updated_at": "2026-04-10T17:10:18Z",
       "browser_download_url": "https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui-0.13.0-linux-x86_64.pkg.tar.zst"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 119,
       "digest": "sha256:afb518e2ba7c22617049cab66595f074c364cafef734c4c5832b847e9d31a1c1",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-04-10T17:10:20Z",
       "updated_at": "2026-04-10T17:10:20Z",
       "browser_download_url": "https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui-0.13.0-linux-x86_64.pkg.tar.zst.sig"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 2607369,
       "digest": "sha256:4c82bb3d68388507bc414f0d4fc5833066115e00cbb6d2683eac827602535cf2",
-      "download_count": 413,
+      "download_count": 417,
       "created_at": "2026-04-10T17:10:17Z",
       "updated_at": "2026-04-10T17:10:17Z",
       "browser_download_url": "https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui-0.13.0-linux-x86_64.tar.gz"
