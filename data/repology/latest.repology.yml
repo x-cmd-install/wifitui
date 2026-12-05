@@ -103,6 +103,17 @@
     - andrey.petrov@shazow.net
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: wifitui
+  visiblename: wifitui
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Fast featureful friendly wifi terminal UI
+  maintainers:
+    - andrey.petrov@shazow.net
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: wifitui
   visiblename: wifitui
