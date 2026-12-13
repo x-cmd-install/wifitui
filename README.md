@@ -37,7 +37,7 @@ Total: **9,249** lines of code across **54** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 357 · **Forks**: 14 · **Open issues**: 46 · **Contributors**: 10
+- **Stars**: 358 · **Forks**: 14 · **Open issues**: 46 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **9,249** lines of code across **54** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 1 | 1 | 0 | 3 |
-| last60d | 2026-10-13 | 0 | 1 | 1 | 1 | 0 | 3 |
-| 90d | 2026-09-13 | 0 | 1 | 1 | 1 | 0 | 3 |
-| last180d | 2026-06-15 | 0 | 4 | 5 | 1 | 1 | 42 |
-| 360d | 2025-12-17 | 5 | 31 | 10 | 13 | 16 | 121 |
-| last720d | 2024-12-22 | 17 | 102 | 12 | 24 | 22 | 337 |
+| 30d | 2026-11-13 | 0 | 1 | 1 | 1 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 1 | 1 | 1 | 0 | 3 |
+| 90d | 2026-09-14 | 0 | 1 | 1 | 1 | 0 | 3 |
+| last180d | 2026-06-16 | 0 | 4 | 5 | 1 | 1 | 42 |
+| 360d | 2025-12-18 | 5 | 31 | 10 | 13 | 16 | 118 |
+| last720d | 2024-12-23 | 17 | 102 | 12 | 24 | 22 | 337 |
 
 ## Release assets
 
@@ -85,16 +85,6 @@ Total: **9,249** lines of code across **54** files in the top 5 languages.
 | [wifitui_0.13.0_checksums.txt](https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui_0.13.0_checksums.txt) | 1.2 KiB | `other` |
 | [wifitui_0.13.0_checksums.txt.sig](https://github.com/shazow/wifitui/releases/download/v0.13.0/wifitui_0.13.0_checksums.txt.sig) | 119 B | `other` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/wifitui). **11** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.13.0` | ✅ latest |
-| Nix unstable | `0.13.0` | ✅ latest |
-| Alpine edge | `0.13.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for wifitui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `wifitui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +94,4 @@ Install metadata for wifitui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:38:28Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:56:47Z._
