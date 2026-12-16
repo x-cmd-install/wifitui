@@ -47,12 +47,12 @@ Total: **9,249** lines of code across **54** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 1 | 1 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 1 | 1 | 1 | 0 | 3 |
-| 90d | 2026-09-16 | 0 | 1 | 1 | 1 | 0 | 3 |
-| last180d | 2026-06-18 | 0 | 4 | 5 | 1 | 1 | 42 |
-| 360d | 2025-12-20 | 5 | 31 | 10 | 13 | 16 | 118 |
-| last720d | 2024-12-25 | 17 | 102 | 12 | 24 | 22 | 337 |
+| 30d | 2026-11-16 | 0 | 1 | 1 | 1 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 1 | 1 | 1 | 0 | 3 |
+| 90d | 2026-09-17 | 0 | 1 | 1 | 1 | 0 | 3 |
+| last180d | 2026-06-19 | 0 | 4 | 5 | 1 | 1 | 42 |
+| 360d | 2025-12-21 | 5 | 30 | 10 | 13 | 16 | 118 |
+| last720d | 2024-12-26 | 17 | 102 | 12 | 24 | 22 | 337 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for wifitui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:54:46Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:54:57Z._
