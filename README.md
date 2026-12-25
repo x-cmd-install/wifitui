@@ -37,7 +37,7 @@ Total: **9,249** lines of code across **54** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 358 · **Forks**: 14 · **Open issues**: 46 · **Contributors**: 10
+- **Stars**: 359 · **Forks**: 14 · **Open issues**: 46 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **9,249** lines of code across **54** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 1 | 1 | 1 | 0 | 3 |
-| 90d | 2026-09-25 | 0 | 1 | 1 | 1 | 0 | 3 |
-| last180d | 2026-06-27 | 0 | 4 | 5 | 1 | 1 | 42 |
-| 360d | 2025-12-29 | 5 | 26 | 10 | 13 | 16 | 112 |
-| last720d | 2025-01-03 | 17 | 102 | 12 | 24 | 22 | 337 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 1 | 1 | 1 | 0 | 3 |
+| 90d | 2026-09-26 | 0 | 1 | 1 | 1 | 0 | 3 |
+| last180d | 2026-06-28 | 0 | 4 | 5 | 1 | 1 | 42 |
+| 360d | 2025-12-30 | 5 | 26 | 10 | 13 | 16 | 112 |
+| last720d | 2025-01-04 | 17 | 102 | 12 | 24 | 22 | 337 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for wifitui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:25:05Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:29:40Z._
